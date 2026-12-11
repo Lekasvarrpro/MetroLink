@@ -1,59 +1,44 @@
-# MetrolinkUi
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+# MetroLink – Smart Transit Ticketing System
 
-## Development server
+MetroLink is a digital public transportation ticketing application designed to simplify the passenger travel experience. It provides a convenient platform for managing journeys, digital tickets, fare calculations, and wallet transactions.
 
-To start a local development server, run:
+## About
 
-```bash
-ng serve
-```
+The application is developed using Angular and integrates with an ASP.NET Core Web API backend and SQL Server database.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Key Features
 
-## Code scaffolding
+- Passenger registration and login
+- Station information
+- Journey management
+- Dynamic fare calculation
+- QR-based digital tickets
+- Digital wallet management
+- Ticket validation
+- Transaction management
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Technologies Used
 
-```bash
-ng generate component component-name
-```
+- Angular
+- TypeScript
+- HTML and CSS
+- ASP.NET Core Web API
+- C#
+- SQL Server
+- Entity Framework Core
+- JWT Authentication
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Backend API
 
-```bash
-ng generate --help
-```
+The frontend communicates with the MetroLink ASP.NET Core Web API for authentication, station information, journey management, ticketing, and wallet operations.
 
-## Building
+## Deployment
 
-To build the project run:
+Frontend: Vercel
 
-```bash
-ng build
-```
+Backend: MonsterASP
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Project Purpose
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+MetroLink aims to provide a convenient and integrated digital transit ticketing experience while reducing dependence on traditional paper-based ticketing processes.
